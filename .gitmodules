@@ -1,3 +1,54 @@
 [submodule "upstream/awesome-llm-apps"]
 	path = upstream/awesome-llm-apps
 	url = https://github.com/Shubhamsaboo/awesome-llm-apps.git
+[submodule "upstream/openai--openai-agents-python"]
+	path = upstream/openai--openai-agents-python
+	url = https://github.com/openai/openai-agents-python.git
+[submodule "upstream/modelcontextprotocol--python-sdk"]
+	path = upstream/modelcontextprotocol--python-sdk
+	url = https://github.com/modelcontextprotocol/python-sdk.git
+[submodule "upstream/modelcontextprotocol--servers"]
+	path = upstream/modelcontextprotocol--servers
+	url = https://github.com/modelcontextprotocol/servers.git
+[submodule "upstream/PrefectHQ--fastmcp"]
+	path = upstream/PrefectHQ--fastmcp
+	url = https://github.com/PrefectHQ/fastmcp.git
+[submodule "upstream/PrefectHQ--prefect"]
+	path = upstream/PrefectHQ--prefect
+	url = https://github.com/PrefectHQ/prefect.git
+[submodule "upstream/pallets--flask"]
+	path = upstream/pallets--flask
+	url = https://github.com/pallets/flask.git
+[submodule "upstream/psf--requests"]
+	path = upstream/psf--requests
+	url = https://github.com/psf/requests.git
+[submodule "upstream/streamlit--streamlit"]
+	path = upstream/streamlit--streamlit
+	url = https://github.com/streamlit/streamlit.git
+[submodule "upstream/langchain-ai--langchain"]
+	path = upstream/langchain-ai--langchain
+	url = https://github.com/langchain-ai/langchain.git
+[submodule "upstream/qdrant--qdrant"]
+	path = upstream/qdrant--qdrant
+	url = https://github.com/qdrant/qdrant.git
+[submodule "upstream/langchain-ai--langgraph"]
+	path = upstream/langchain-ai--langgraph
+	url = https://github.com/langchain-ai/langgraph.git
+[submodule "upstream/pandas-dev--pandas"]
+	path = upstream/pandas-dev--pandas
+	url = https://github.com/pandas-dev/pandas.git
+[submodule "upstream/astral-sh--ruff"]
+	path = upstream/astral-sh--ruff
+	url = https://github.com/astral-sh/ruff.git
+[submodule "upstream/pytest-dev--pytest"]
+	path = upstream/pytest-dev--pytest
+	url = https://github.com/pytest-dev/pytest.git
+[submodule "upstream/huggingface--transformers"]
+	path = upstream/huggingface--transformers
+	url = https://github.com/huggingface/transformers.git
+[submodule "upstream/fastapi--fastapi"]
+	path = upstream/fastapi--fastapi
+	url = https://github.com/fastapi/fastapi.git
+[submodule "upstream/langflow-ai--langflow"]
+	path = upstream/langflow-ai--langflow
+	url = https://github.com/langflow-ai/langflow.git

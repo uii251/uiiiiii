@@ -1,0 +1,920 @@
+{
+  "source": {
+    "repository": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "commit": "6930837675b2f0c6ab6a8f119e039d95025a1332",
+    "license": "Apache-2.0",
+    "licenseFile": "LICENSE-APACHE-2.0.txt"
+  },
+  "importedGroups": [
+    {
+      "sourcePath": "starter_ai_agents/ai_data_analysis_agent",
+      "localPath": "projects/awesome-llm-apps/starter_ai_agents/ai_data_analysis_agent",
+      "files": 3
+    },
+    {
+      "sourcePath": "starter_ai_agents/openai_research_agent",
+      "localPath": "projects/awesome-llm-apps/starter_ai_agents/openai_research_agent",
+      "files": 3
+    },
+    {
+      "sourcePath": "starter_ai_agents/ai_blog_to_podcast_agent",
+      "localPath": "projects/awesome-llm-apps/starter_ai_agents/ai_blog_to_podcast_agent",
+      "files": 3
+    },
+    {
+      "sourcePath": "mcp_ai_agents/github_mcp_agent",
+      "localPath": "projects/awesome-llm-apps/mcp_ai_agents/github_mcp_agent",
+      "files": 3
+    },
+    {
+      "sourcePath": "rag_tutorials/local_rag_agent",
+      "localPath": "projects/awesome-llm-apps/rag_tutorials/local_rag_agent",
+      "files": 3
+    },
+    {
+      "sourcePath": "agent_skills/dependency-doctor",
+      "localPath": "projects/awesome-llm-apps/agent_skills/dependency-doctor",
+      "files": 4
+    },
+    {
+      "sourcePath": "agent_skills/commit-archaeologist",
+      "localPath": "projects/awesome-llm-apps/agent_skills/commit-archaeologist",
+      "files": 4
+    },
+    {
+      "sourcePath": "always_on_agents/release_radar_agent",
+      "localPath": "projects/awesome-llm-apps/always_on_agents/release_radar_agent",
+      "files": 13
+    },
+    {
+      "sourcePath": "ai_agent_framework_crash_course/openai_sdk_crash_course/1_starter_agent",
+      "localPath": "projects/awesome-llm-apps/ai_agent_framework_crash_course/openai_sdk_crash_course/1_starter_agent",
+      "files": 8
+    },
+    {
+      "sourcePath": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_teaching_agent_team",
+      "localPath": "projects/awesome-llm-apps/advanced_ai_agents/multi_agent_apps/agent_teams/ai_teaching_agent_team",
+      "files": 3
+    },
+    {
+      "sourcePath": "mcp_ai_agents/dependency_upgrade_advisor",
+      "localPath": "projects/awesome-llm-apps/mcp_ai_agents/dependency_upgrade_advisor",
+      "files": 3
+    },
+    {
+      "sourcePath": "advanced_llm_apps/llm_optimization_tools/toonify_token_optimization",
+      "localPath": "projects/awesome-llm-apps/advanced_llm_apps/llm_optimization_tools/toonify_token_optimization",
+      "files": 6
+    },
+    {
+      "sourcePath": "starter_ai_agents/mixture_of_agents",
+      "localPath": "projects/awesome-llm-apps/starter_ai_agents/mixture_of_agents",
+      "files": 3
+    },
+    {
+      "sourcePath": "advanced_llm_apps/chat_with_X_tutorials/chat_with_pdf",
+      "localPath": "projects/awesome-llm-apps/advanced_llm_apps/chat_with_X_tutorials/chat_with_pdf",
+      "files": 7
+    },
+    {
+      "sourcePath": "advanced_llm_apps/chat_with_X_tutorials/chat_with_github",
+      "localPath": "projects/awesome-llm-apps/advanced_llm_apps/chat_with_X_tutorials/chat_with_github",
+      "files": 4
+    },
+    {
+      "sourcePath": "rag_tutorials/rag_chain",
+      "localPath": "projects/awesome-llm-apps/rag_tutorials/rag_chain",
+      "files": 3
+    },
+    {
+      "sourcePath": "advanced_ai_agents/single_agent_apps/ai_meeting_agent",
+      "localPath": "projects/awesome-llm-apps/advanced_ai_agents/single_agent_apps/ai_meeting_agent",
+      "files": 4
+    },
+    {
+      "sourcePath": "mcp_ai_agents/openai_remote_mcp_bridge",
+      "localPath": "projects/awesome-llm-apps/mcp_ai_agents/openai_remote_mcp_bridge",
+      "files": 5
+    },
+    {
+      "sourcePath": "ai_agent_framework_crash_course/openai_sdk_crash_course/3_tool_using_agent",
+      "localPath": "projects/awesome-llm-apps/ai_agent_framework_crash_course/openai_sdk_crash_course/3_tool_using_agent",
+      "files": 18
+    },
+    {
+      "sourcePath": "advanced_ai_agents/multi_agent_apps/agent_teams/llm_panel_agent_team",
+      "localPath": "projects/awesome-llm-apps/advanced_ai_agents/multi_agent_apps/agent_teams/llm_panel_agent_team",
+      "files": 5
+    },
+    {
+      "sourcePath": "agent_skills/scope-creep-detector",
+      "localPath": "projects/awesome-llm-apps/agent_skills/scope-creep-detector",
+      "files": 4
+    }
+  ],
+  "files": [
+    {
+      "sourcePath": "starter_ai_agents/ai_data_analysis_agent/README.md",
+      "localPath": "projects/awesome-llm-apps/starter_ai_agents/ai_data_analysis_agent/README.md",
+      "gitBlobSha": "c145620f1a9374816b452bbf26ad4b68765b29c6",
+      "bytes": 2020
+    },
+    {
+      "sourcePath": "starter_ai_agents/ai_data_analysis_agent/ai_data_analyst.py",
+      "localPath": "projects/awesome-llm-apps/starter_ai_agents/ai_data_analysis_agent/ai_data_analyst.py",
+      "gitBlobSha": "9fe0b49a0b9a4b26c0d380756ec37858ea358377",
+      "bytes": 4973
+    },
+    {
+      "sourcePath": "starter_ai_agents/ai_data_analysis_agent/requirements.txt",
+      "localPath": "projects/awesome-llm-apps/starter_ai_agents/ai_data_analysis_agent/requirements.txt",
+      "gitBlobSha": "b705749fa44cf938730714538d93ef000a1521b8",
+      "bytes": 81
+    },
+    {
+      "sourcePath": "starter_ai_agents/openai_research_agent/README.md",
+      "localPath": "projects/awesome-llm-apps/starter_ai_agents/openai_research_agent/README.md",
+      "gitBlobSha": "a7c218209f5b8c5ab2faee020351845565b8587f",
+      "bytes": 1904
+    },
+    {
+      "sourcePath": "starter_ai_agents/openai_research_agent/requirements.txt",
+      "localPath": "projects/awesome-llm-apps/starter_ai_agents/openai_research_agent/requirements.txt",
+      "gitBlobSha": "ba5ed620b6de2570be23f84c639f3a809fd84a9e",
+      "bytes": 53
+    },
+    {
+      "sourcePath": "starter_ai_agents/openai_research_agent/research_agent.py",
+      "localPath": "projects/awesome-llm-apps/starter_ai_agents/openai_research_agent/research_agent.py",
+      "gitBlobSha": "2c070be641b245d4bb0860485e1f9856c46f0b8b",
+      "bytes": 12657
+    },
+    {
+      "sourcePath": "starter_ai_agents/ai_blog_to_podcast_agent/README.md",
+      "localPath": "projects/awesome-llm-apps/starter_ai_agents/ai_blog_to_podcast_agent/README.md",
+      "gitBlobSha": "7fc41d8d9beee35d0e295dbf5079b1d80491249c",
+      "bytes": 1778
+    },
+    {
+      "sourcePath": "starter_ai_agents/ai_blog_to_podcast_agent/blog_to_podcast_agent.py",
+      "localPath": "projects/awesome-llm-apps/starter_ai_agents/ai_blog_to_podcast_agent/blog_to_podcast_agent.py",
+      "gitBlobSha": "1dafccedf20331fc5df3bad35d3963e549b1be46",
+      "bytes": 3614
+    },
+    {
+      "sourcePath": "starter_ai_agents/ai_blog_to_podcast_agent/requirements.txt",
+      "localPath": "projects/awesome-llm-apps/starter_ai_agents/ai_blog_to_podcast_agent/requirements.txt",
+      "gitBlobSha": "4b1208fff724e95a368d14e46f846430d0be3727",
+      "bytes": 93
+    },
+    {
+      "sourcePath": "mcp_ai_agents/github_mcp_agent/README.md",
+      "localPath": "projects/awesome-llm-apps/mcp_ai_agents/github_mcp_agent/README.md",
+      "gitBlobSha": "0b001eab4803cfb57ab09b8f3b14c8385358b495",
+      "bytes": 2555
+    },
+    {
+      "sourcePath": "mcp_ai_agents/github_mcp_agent/github_agent.py",
+      "localPath": "projects/awesome-llm-apps/mcp_ai_agents/github_mcp_agent/github_agent.py",
+      "gitBlobSha": "da0618ddd426fa10cde35f35af862efe8843f336",
+      "bytes": 5917
+    },
+    {
+      "sourcePath": "mcp_ai_agents/github_mcp_agent/requirements.txt",
+      "localPath": "projects/awesome-llm-apps/mcp_ai_agents/github_mcp_agent/requirements.txt",
+      "gitBlobSha": "761dba7d39bdbb498d66a972b3124faf97f8a9e2",
+      "bytes": 55
+    },
+    {
+      "sourcePath": "rag_tutorials/local_rag_agent/README.md",
+      "localPath": "projects/awesome-llm-apps/rag_tutorials/local_rag_agent/README.md",
+      "gitBlobSha": "659c58df029ad01da91945c085d623bb1bb9e377",
+      "bytes": 1806
+    },
+    {
+      "sourcePath": "rag_tutorials/local_rag_agent/local_rag_agent.py",
+      "localPath": "projects/awesome-llm-apps/rag_tutorials/local_rag_agent/local_rag_agent.py",
+      "gitBlobSha": "6d3473095f12262bd5c1f2e751e6b70b96de6035",
+      "bytes": 1180
+    },
+    {
+      "sourcePath": "rag_tutorials/local_rag_agent/requirements.txt",
+      "localPath": "projects/awesome-llm-apps/rag_tutorials/local_rag_agent/requirements.txt",
+      "gitBlobSha": "5d6834545ca25bc3d3f4539d91215f0a55edc11c",
+      "bytes": 40
+    },
+    {
+      "sourcePath": "agent_skills/dependency-doctor/README.md",
+      "localPath": "projects/awesome-llm-apps/agent_skills/dependency-doctor/README.md",
+      "gitBlobSha": "1c2a2debe8fd1b54c4e64ed9a1dabcf243d7a67b",
+      "bytes": 1994
+    },
+    {
+      "sourcePath": "agent_skills/dependency-doctor/SKILL.md",
+      "localPath": "projects/awesome-llm-apps/agent_skills/dependency-doctor/SKILL.md",
+      "gitBlobSha": "8ade5c4e1b76abc536f5715060c2cd17d3b53e29",
+      "bytes": 5631
+    },
+    {
+      "sourcePath": "agent_skills/dependency-doctor/references/dependency-pitfalls.md",
+      "localPath": "projects/awesome-llm-apps/agent_skills/dependency-doctor/references/dependency-pitfalls.md",
+      "gitBlobSha": "bd025115b43853a0a2d88f079ea269d7593203ff",
+      "bytes": 3126
+    },
+    {
+      "sourcePath": "agent_skills/dependency-doctor/scripts/dep_doctor.py",
+      "localPath": "projects/awesome-llm-apps/agent_skills/dependency-doctor/scripts/dep_doctor.py",
+      "gitBlobSha": "8721e25f2090396b46585be485bac181e74d148d",
+      "bytes": 19123
+    },
+    {
+      "sourcePath": "agent_skills/commit-archaeologist/README.md",
+      "localPath": "projects/awesome-llm-apps/agent_skills/commit-archaeologist/README.md",
+      "gitBlobSha": "8bc3c9f4c618aaaa66755e75f6ac797e25d3b9fa",
+      "bytes": 2343
+    },
+    {
+      "sourcePath": "agent_skills/commit-archaeologist/SKILL.md",
+      "localPath": "projects/awesome-llm-apps/agent_skills/commit-archaeologist/SKILL.md",
+      "gitBlobSha": "a80214bea58747d97e9e128d58930658bee912d1",
+      "bytes": 5496
+    },
+    {
+      "sourcePath": "agent_skills/commit-archaeologist/references/reading-git-history.md",
+      "localPath": "projects/awesome-llm-apps/agent_skills/commit-archaeologist/references/reading-git-history.md",
+      "gitBlobSha": "10cfb466aa6cadc57cd2c020690731fa7f720b73",
+      "bytes": 3984
+    },
+    {
+      "sourcePath": "agent_skills/commit-archaeologist/scripts/archaeologist.py",
+      "localPath": "projects/awesome-llm-apps/agent_skills/commit-archaeologist/scripts/archaeologist.py",
+      "gitBlobSha": "82b9a7be1a6d00398707d5c054badf062f35454b",
+      "bytes": 14381
+    },
+    {
+      "sourcePath": "always_on_agents/release_radar_agent/README.md",
+      "localPath": "projects/awesome-llm-apps/always_on_agents/release_radar_agent/README.md",
+      "gitBlobSha": "3b4e47b80d64c53de6c8b8dce0902cc8e62fa7ed",
+      "bytes": 6429
+    },
+    {
+      "sourcePath": "always_on_agents/release_radar_agent/__init__.py",
+      "localPath": "projects/awesome-llm-apps/always_on_agents/release_radar_agent/__init__.py",
+      "gitBlobSha": "96c82866b9b10b452a044be7ce2c14ad7970141f",
+      "bytes": 180
+    },
+    {
+      "sourcePath": "always_on_agents/release_radar_agent/agent.py",
+      "localPath": "projects/awesome-llm-apps/always_on_agents/release_radar_agent/agent.py",
+      "gitBlobSha": "900cd89f1cc94c9953744797faa4b56514d37002",
+      "bytes": 1682
+    },
+    {
+      "sourcePath": "always_on_agents/release_radar_agent/delivery.py",
+      "localPath": "projects/awesome-llm-apps/always_on_agents/release_radar_agent/delivery.py",
+      "gitBlobSha": "056c5d8716e3ae05739b5080d0c3308649426429",
+      "bytes": 10563
+    },
+    {
+      "sourcePath": "always_on_agents/release_radar_agent/radar.py",
+      "localPath": "projects/awesome-llm-apps/always_on_agents/release_radar_agent/radar.py",
+      "gitBlobSha": "56723f77f78f1339f69b0a00ae2c4868ed90bb78",
+      "bytes": 15223
+    },
+    {
+      "sourcePath": "always_on_agents/release_radar_agent/ranker.py",
+      "localPath": "projects/awesome-llm-apps/always_on_agents/release_radar_agent/ranker.py",
+      "gitBlobSha": "147596813a38d69e5689ed7e88ae30bb2b820078",
+      "bytes": 4267
+    },
+    {
+      "sourcePath": "always_on_agents/release_radar_agent/requirements.txt",
+      "localPath": "projects/awesome-llm-apps/always_on_agents/release_radar_agent/requirements.txt",
+      "gitBlobSha": "1cbe3cab6d33d647cc245c6cc92f1282dda78d7f",
+      "bytes": 53
+    },
+    {
+      "sourcePath": "always_on_agents/release_radar_agent/scheduler_api.py",
+      "localPath": "projects/awesome-llm-apps/always_on_agents/release_radar_agent/scheduler_api.py",
+      "gitBlobSha": "dbe7ffa0fe2f4b18c39d31744b79385a193ea471",
+      "bytes": 3417
+    },
+    {
+      "sourcePath": "always_on_agents/release_radar_agent/tests/eval/eval_config.yaml",
+      "localPath": "projects/awesome-llm-apps/always_on_agents/release_radar_agent/tests/eval/eval_config.yaml",
+      "gitBlobSha": "e4dc4dee0b10b4beaf342becec8efa964f317953",
+      "bytes": 981
+    },
+    {
+      "sourcePath": "always_on_agents/release_radar_agent/tests/unit/test_radar.py",
+      "localPath": "projects/awesome-llm-apps/always_on_agents/release_radar_agent/tests/unit/test_radar.py",
+      "gitBlobSha": "aceae264fefdb66ff669c30435d8d27e9e6fcee4",
+      "bytes": 5825
+    },
+    {
+      "sourcePath": "always_on_agents/release_radar_agent/tests/unit/test_ranker.py",
+      "localPath": "projects/awesome-llm-apps/always_on_agents/release_radar_agent/tests/unit/test_ranker.py",
+      "gitBlobSha": "fb6744d48499cef90f0f0be49aa98bbbc55780bb",
+      "bytes": 2932
+    },
+    {
+      "sourcePath": "always_on_agents/release_radar_agent/tests/unit/test_scheduler_api.py",
+      "localPath": "projects/awesome-llm-apps/always_on_agents/release_radar_agent/tests/unit/test_scheduler_api.py",
+      "gitBlobSha": "e3afe220ec5db2063afd4fe03201dc0789318533",
+      "bytes": 2670
+    },
+    {
+      "sourcePath": "always_on_agents/release_radar_agent/tests/unit/test_yanked_releases.py",
+      "localPath": "projects/awesome-llm-apps/always_on_agents/release_radar_agent/tests/unit/test_yanked_releases.py",
+      "gitBlobSha": "34b5f03deddcd82547c6d7bf6d5e073bc520ce7a",
+      "bytes": 4004
+    },
+    {
+      "sourcePath": "ai_agent_framework_crash_course/openai_sdk_crash_course/1_starter_agent/.env.example",
+      "localPath": "projects/awesome-llm-apps/ai_agent_framework_crash_course/openai_sdk_crash_course/1_starter_agent/.env.example",
+      "gitBlobSha": "5b7105d1df4d32aabc5dfdd0993fad6de5d10c66",
+      "bytes": 66
+    },
+    {
+      "sourcePath": "ai_agent_framework_crash_course/openai_sdk_crash_course/1_starter_agent/1_personal_assistant_agent/README.md",
+      "localPath": "projects/awesome-llm-apps/ai_agent_framework_crash_course/openai_sdk_crash_course/1_starter_agent/1_personal_assistant_agent/README.md",
+      "gitBlobSha": "9b8864805227d819724ba6fd99bab66ed71ee0fb",
+      "bytes": 1391
+    },
+    {
+      "sourcePath": "ai_agent_framework_crash_course/openai_sdk_crash_course/1_starter_agent/1_personal_assistant_agent/__init__.py",
+      "localPath": "projects/awesome-llm-apps/ai_agent_framework_crash_course/openai_sdk_crash_course/1_starter_agent/1_personal_assistant_agent/__init__.py",
+      "gitBlobSha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "bytes": 0
+    },
+    {
+      "sourcePath": "ai_agent_framework_crash_course/openai_sdk_crash_course/1_starter_agent/1_personal_assistant_agent/agent.py",
+      "localPath": "projects/awesome-llm-apps/ai_agent_framework_crash_course/openai_sdk_crash_course/1_starter_agent/1_personal_assistant_agent/agent.py",
+      "gitBlobSha": "f8e3aabe9901ca9de3811e5ca8b60c124b3f0bef",
+      "bytes": 1402
+    },
+    {
+      "sourcePath": "ai_agent_framework_crash_course/openai_sdk_crash_course/1_starter_agent/1_personal_assistant_agent/env.example",
+      "localPath": "projects/awesome-llm-apps/ai_agent_framework_crash_course/openai_sdk_crash_course/1_starter_agent/1_personal_assistant_agent/env.example",
+      "gitBlobSha": "4eb3531e3bec2093ef94e34bbfb81dc63a87d8f8",
+      "bytes": 67
+    },
+    {
+      "sourcePath": "ai_agent_framework_crash_course/openai_sdk_crash_course/1_starter_agent/README.md",
+      "localPath": "projects/awesome-llm-apps/ai_agent_framework_crash_course/openai_sdk_crash_course/1_starter_agent/README.md",
+      "gitBlobSha": "ec9e96947dc099519dd2fe1593dc914392833ed3",
+      "bytes": 5078
+    },
+    {
+      "sourcePath": "ai_agent_framework_crash_course/openai_sdk_crash_course/1_starter_agent/app.py",
+      "localPath": "projects/awesome-llm-apps/ai_agent_framework_crash_course/openai_sdk_crash_course/1_starter_agent/app.py",
+      "gitBlobSha": "1451d84cc2249de5251572eec13d776ee330a445",
+      "bytes": 5847
+    },
+    {
+      "sourcePath": "ai_agent_framework_crash_course/openai_sdk_crash_course/1_starter_agent/requirements.txt",
+      "localPath": "projects/awesome-llm-apps/ai_agent_framework_crash_course/openai_sdk_crash_course/1_starter_agent/requirements.txt",
+      "gitBlobSha": "5f8547ddc72297b8a4190d5dc0ddea07ac1ed147",
+      "bytes": 60
+    },
+    {
+      "sourcePath": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_teaching_agent_team/README.md",
+      "localPath": "projects/awesome-llm-apps/advanced_ai_agents/multi_agent_apps/agent_teams/ai_teaching_agent_team/README.md",
+      "gitBlobSha": "5c0416fddb1ba2e68f768fed0c4f30cfa6bc9983",
+      "bytes": 3255
+    },
+    {
+      "sourcePath": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_teaching_agent_team/requirements.txt",
+      "localPath": "projects/awesome-llm-apps/advanced_ai_agents/multi_agent_apps/agent_teams/ai_teaching_agent_team/requirements.txt",
+      "gitBlobSha": "38bad44fdb5d3d9a50bf3aecf7d331f5f4287ecc",
+      "bytes": 163
+    },
+    {
+      "sourcePath": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_teaching_agent_team/teaching_agent_team.py",
+      "localPath": "projects/awesome-llm-apps/advanced_ai_agents/multi_agent_apps/agent_teams/ai_teaching_agent_team/teaching_agent_team.py",
+      "gitBlobSha": "6ea409c38069ac7f1db08d839abf4d63416f09de",
+      "bytes": 10989
+    },
+    {
+      "sourcePath": "mcp_ai_agents/dependency_upgrade_advisor/README.md",
+      "localPath": "projects/awesome-llm-apps/mcp_ai_agents/dependency_upgrade_advisor/README.md",
+      "gitBlobSha": "eb70a77f2412122fcdcd622aa295459ea1d81cea",
+      "bytes": 4019
+    },
+    {
+      "sourcePath": "mcp_ai_agents/dependency_upgrade_advisor/dependency_upgrade_advisor.py",
+      "localPath": "projects/awesome-llm-apps/mcp_ai_agents/dependency_upgrade_advisor/dependency_upgrade_advisor.py",
+      "gitBlobSha": "3fa3adf3c818f67941d17adbe65354fee5e27028",
+      "bytes": 12642
+    },
+    {
+      "sourcePath": "mcp_ai_agents/dependency_upgrade_advisor/requirements.txt",
+      "localPath": "projects/awesome-llm-apps/mcp_ai_agents/dependency_upgrade_advisor/requirements.txt",
+      "gitBlobSha": "c2ecdeacb5b18ef7dcf59d9c311f40a44bb65698",
+      "bytes": 49
+    },
+    {
+      "sourcePath": "advanced_llm_apps/llm_optimization_tools/toonify_token_optimization/README.md",
+      "localPath": "projects/awesome-llm-apps/advanced_llm_apps/llm_optimization_tools/toonify_token_optimization/README.md",
+      "gitBlobSha": "5011a29aa3288b2298e23d7f83fc777412f58167",
+      "bytes": 4087
+    },
+    {
+      "sourcePath": "advanced_llm_apps/llm_optimization_tools/toonify_token_optimization/quick_test.py",
+      "localPath": "projects/awesome-llm-apps/advanced_llm_apps/llm_optimization_tools/toonify_token_optimization/quick_test.py",
+      "gitBlobSha": "0420055839d9b8a884df43e38ecdfc1174fd862d",
+      "bytes": 2030
+    },
+    {
+      "sourcePath": "advanced_llm_apps/llm_optimization_tools/toonify_token_optimization/requirements.txt",
+      "localPath": "projects/awesome-llm-apps/advanced_llm_apps/llm_optimization_tools/toonify_token_optimization/requirements.txt",
+      "gitBlobSha": "8ca80e3fd5146dc83354b22c516348febbc4f853",
+      "bytes": 96
+    },
+    {
+      "sourcePath": "advanced_llm_apps/llm_optimization_tools/toonify_token_optimization/test_token_counting.py",
+      "localPath": "projects/awesome-llm-apps/advanced_llm_apps/llm_optimization_tools/toonify_token_optimization/test_token_counting.py",
+      "gitBlobSha": "fb50f8a798d742f895b635aea910632b305ebcaa",
+      "bytes": 1297
+    },
+    {
+      "sourcePath": "advanced_llm_apps/llm_optimization_tools/toonify_token_optimization/toonify_app.py",
+      "localPath": "projects/awesome-llm-apps/advanced_llm_apps/llm_optimization_tools/toonify_token_optimization/toonify_app.py",
+      "gitBlobSha": "2144c9f09e2faa8d701666aac93099459852a2f0",
+      "bytes": 11405
+    },
+    {
+      "sourcePath": "advanced_llm_apps/llm_optimization_tools/toonify_token_optimization/toonify_demo.py",
+      "localPath": "projects/awesome-llm-apps/advanced_llm_apps/llm_optimization_tools/toonify_token_optimization/toonify_demo.py",
+      "gitBlobSha": "216efcfe5051cb82546195dae79c5cb7b1435bf0",
+      "bytes": 9548
+    },
+    {
+      "sourcePath": "starter_ai_agents/mixture_of_agents/mixture-of-agents.py",
+      "localPath": "projects/awesome-llm-apps/starter_ai_agents/mixture_of_agents/mixture-of-agents.py",
+      "gitBlobSha": "6583654704462a8f851908596998692ef06f1ee6",
+      "bytes": 4884
+    },
+    {
+      "sourcePath": "starter_ai_agents/mixture_of_agents/requirements.txt",
+      "localPath": "projects/awesome-llm-apps/starter_ai_agents/mixture_of_agents/requirements.txt",
+      "gitBlobSha": "548cff36bd779b42f00137bd58e9fb7db60dfb25",
+      "bytes": 18
+    },
+    {
+      "sourcePath": "starter_ai_agents/mixture_of_agents/test_reference_failures.py",
+      "localPath": "projects/awesome-llm-apps/starter_ai_agents/mixture_of_agents/test_reference_failures.py",
+      "gitBlobSha": "4dd8736ffa1df3df18f5aa96cf6ab81c1a2dfd58",
+      "bytes": 4087
+    },
+    {
+      "sourcePath": "advanced_llm_apps/chat_with_X_tutorials/chat_with_pdf/README.md",
+      "localPath": "projects/awesome-llm-apps/advanced_llm_apps/chat_with_X_tutorials/chat_with_pdf/README.md",
+      "gitBlobSha": "a8c50f8f4c9a906553f5ed406173057f93f05d10",
+      "bytes": 2333
+    },
+    {
+      "sourcePath": "advanced_llm_apps/chat_with_X_tutorials/chat_with_pdf/chat_pdf.py",
+      "localPath": "projects/awesome-llm-apps/advanced_llm_apps/chat_with_X_tutorials/chat_with_pdf/chat_pdf.py",
+      "gitBlobSha": "b4f0f73eff66c49b23cce5a57e2678b4aaedaa56",
+      "bytes": 1073
+    },
+    {
+      "sourcePath": "advanced_llm_apps/chat_with_X_tutorials/chat_with_pdf/chat_pdf_llama3.2.py",
+      "localPath": "projects/awesome-llm-apps/advanced_llm_apps/chat_with_X_tutorials/chat_with_pdf/chat_pdf_llama3.2.py",
+      "gitBlobSha": "242731abecf42dd4d8ac41aa43f9893e915d8abf",
+      "bytes": 2601
+    },
+    {
+      "sourcePath": "advanced_llm_apps/chat_with_X_tutorials/chat_with_pdf/chat_pdf_llama3.py",
+      "localPath": "projects/awesome-llm-apps/advanced_llm_apps/chat_with_X_tutorials/chat_with_pdf/chat_pdf_llama3.py",
+      "gitBlobSha": "e5addf6719acd3928f7e9cdbc79549fdaac92bba",
+      "bytes": 1273
+    },
+    {
+      "sourcePath": "advanced_llm_apps/chat_with_X_tutorials/chat_with_pdf/pdf_session.py",
+      "localPath": "projects/awesome-llm-apps/advanced_llm_apps/chat_with_X_tutorials/chat_with_pdf/pdf_session.py",
+      "gitBlobSha": "8cec202024305e868f419e015338d3c995a22038",
+      "bytes": 1212
+    },
+    {
+      "sourcePath": "advanced_llm_apps/chat_with_X_tutorials/chat_with_pdf/requirements.txt",
+      "localPath": "projects/awesome-llm-apps/advanced_llm_apps/chat_with_X_tutorials/chat_with_pdf/requirements.txt",
+      "gitBlobSha": "47fe46a6c943d5214ba80daf6d23b3973ed4dd2a",
+      "bytes": 35
+    },
+    {
+      "sourcePath": "advanced_llm_apps/chat_with_X_tutorials/chat_with_pdf/test_pdf_session.py",
+      "localPath": "projects/awesome-llm-apps/advanced_llm_apps/chat_with_X_tutorials/chat_with_pdf/test_pdf_session.py",
+      "gitBlobSha": "4e667bcac5e64192a61247ae829b494d8cb6c134",
+      "bytes": 8620
+    },
+    {
+      "sourcePath": "advanced_llm_apps/chat_with_X_tutorials/chat_with_github/README.md",
+      "localPath": "projects/awesome-llm-apps/advanced_llm_apps/chat_with_X_tutorials/chat_with_github/README.md",
+      "gitBlobSha": "c6118c927318e4aea5941a518f0c0fe78a559a0b",
+      "bytes": 1920
+    },
+    {
+      "sourcePath": "advanced_llm_apps/chat_with_X_tutorials/chat_with_github/chat_github.py",
+      "localPath": "projects/awesome-llm-apps/advanced_llm_apps/chat_with_X_tutorials/chat_with_github/chat_github.py",
+      "gitBlobSha": "fa01901bcaa700dfa16e6599c1631c0940649ccc",
+      "bytes": 1265
+    },
+    {
+      "sourcePath": "advanced_llm_apps/chat_with_X_tutorials/chat_with_github/chat_github_llama3.py",
+      "localPath": "projects/awesome-llm-apps/advanced_llm_apps/chat_with_X_tutorials/chat_with_github/chat_github_llama3.py",
+      "gitBlobSha": "d700482dab2a140a88ee79e003535171f6ac33b2",
+      "bytes": 2260
+    },
+    {
+      "sourcePath": "advanced_llm_apps/chat_with_X_tutorials/chat_with_github/requirements.txt",
+      "localPath": "projects/awesome-llm-apps/advanced_llm_apps/chat_with_X_tutorials/chat_with_github/requirements.txt",
+      "gitBlobSha": "b9431cd80ce3fd069820779cc2f0eab18e9f8e10",
+      "bytes": 28
+    },
+    {
+      "sourcePath": "rag_tutorials/rag_chain/README.md",
+      "localPath": "projects/awesome-llm-apps/rag_tutorials/rag_chain/README.md",
+      "gitBlobSha": "c253d7319febbfd7b0964fae4f32f2d15a64e8a6",
+      "bytes": 2914
+    },
+    {
+      "sourcePath": "rag_tutorials/rag_chain/app.py",
+      "localPath": "projects/awesome-llm-apps/rag_tutorials/rag_chain/app.py",
+      "gitBlobSha": "714999da2ea49a937b22d4596cc93a5f6ad22a92",
+      "bytes": 7393
+    },
+    {
+      "sourcePath": "rag_tutorials/rag_chain/requirements.txt",
+      "localPath": "projects/awesome-llm-apps/rag_tutorials/rag_chain/requirements.txt",
+      "gitBlobSha": "58f1e7bf3dedfb6e91a795eea62cc7de07f0b6b2",
+      "bytes": 143
+    },
+    {
+      "sourcePath": "advanced_ai_agents/single_agent_apps/ai_meeting_agent/README.md",
+      "localPath": "projects/awesome-llm-apps/advanced_ai_agents/single_agent_apps/ai_meeting_agent/README.md",
+      "gitBlobSha": "47148d27dfecd3cea2a39328d99f635503eb3e18",
+      "bytes": 1754
+    },
+    {
+      "sourcePath": "advanced_ai_agents/single_agent_apps/ai_meeting_agent/meeting_agent.py",
+      "localPath": "projects/awesome-llm-apps/advanced_ai_agents/single_agent_apps/ai_meeting_agent/meeting_agent.py",
+      "gitBlobSha": "e897f67d8058f07a1cfa72e8ac5b804261f5b2e3",
+      "bytes": 9288
+    },
+    {
+      "sourcePath": "advanced_ai_agents/single_agent_apps/ai_meeting_agent/requirements.txt",
+      "localPath": "projects/awesome-llm-apps/advanced_ai_agents/single_agent_apps/ai_meeting_agent/requirements.txt",
+      "gitBlobSha": "a22541ef4ede9c0ea36f1b8bbe8dc9638be60d54",
+      "bytes": 48
+    },
+    {
+      "sourcePath": "advanced_ai_agents/single_agent_apps/ai_meeting_agent/test_meeting_agent.py",
+      "localPath": "projects/awesome-llm-apps/advanced_ai_agents/single_agent_apps/ai_meeting_agent/test_meeting_agent.py",
+      "gitBlobSha": "fda68a740ff0da375f7f4aa4d30023a8c606ebd8",
+      "bytes": 3049
+    },
+    {
+      "sourcePath": "mcp_ai_agents/openai_remote_mcp_bridge/README.md",
+      "localPath": "projects/awesome-llm-apps/mcp_ai_agents/openai_remote_mcp_bridge/README.md",
+      "gitBlobSha": "0807794961db96540475a04bc214b11671e9b93b",
+      "bytes": 4183
+    },
+    {
+      "sourcePath": "mcp_ai_agents/openai_remote_mcp_bridge/openai_remote_mcp_bridge.py",
+      "localPath": "projects/awesome-llm-apps/mcp_ai_agents/openai_remote_mcp_bridge/openai_remote_mcp_bridge.py",
+      "gitBlobSha": "c4084cfd61c76097f0e5c26af23ac756bea472a9",
+      "bytes": 18889
+    },
+    {
+      "sourcePath": "mcp_ai_agents/openai_remote_mcp_bridge/requirements.txt",
+      "localPath": "projects/awesome-llm-apps/mcp_ai_agents/openai_remote_mcp_bridge/requirements.txt",
+      "gitBlobSha": "38513b2e9d321256846baf540def066f45d132a2",
+      "bytes": 30
+    },
+    {
+      "sourcePath": "mcp_ai_agents/openai_remote_mcp_bridge/test_call_budget.py",
+      "localPath": "projects/awesome-llm-apps/mcp_ai_agents/openai_remote_mcp_bridge/test_call_budget.py",
+      "gitBlobSha": "8c923f585964bfb90d7ccaf877f14cdcbd60cf0a",
+      "bytes": 2691
+    },
+    {
+      "sourcePath": "mcp_ai_agents/openai_remote_mcp_bridge/test_openai_remote_mcp_bridge.py",
+      "localPath": "projects/awesome-llm-apps/mcp_ai_agents/openai_remote_mcp_bridge/test_openai_remote_mcp_bridge.py",
+      "gitBlobSha": "488a659138b421151a9860ebd4293761783bf929",
+      "bytes": 7653
+    },
+    {
+      "sourcePath": "ai_agent_framework_crash_course/openai_sdk_crash_course/3_tool_using_agent/3_1_function_tools/README.md",
+      "localPath": "projects/awesome-llm-apps/ai_agent_framework_crash_course/openai_sdk_crash_course/3_tool_using_agent/3_1_function_tools/README.md",
+      "gitBlobSha": "a68636e19554fa9665786c0e135003e30b4bcd46",
+      "bytes": 1590
+    },
+    {
+      "sourcePath": "ai_agent_framework_crash_course/openai_sdk_crash_course/3_tool_using_agent/3_1_function_tools/__init__.py",
+      "localPath": "projects/awesome-llm-apps/ai_agent_framework_crash_course/openai_sdk_crash_course/3_tool_using_agent/3_1_function_tools/__init__.py",
+      "gitBlobSha": "04b04664c346506dce9261fa36528e523664a8a7",
+      "bytes": 31
+    },
+    {
+      "sourcePath": "ai_agent_framework_crash_course/openai_sdk_crash_course/3_tool_using_agent/3_1_function_tools/agent.py",
+      "localPath": "projects/awesome-llm-apps/ai_agent_framework_crash_course/openai_sdk_crash_course/3_tool_using_agent/3_1_function_tools/agent.py",
+      "gitBlobSha": "4f46a6334fafa55725bc4dfe6d9bcb8a4316c646",
+      "bytes": 869
+    },
+    {
+      "sourcePath": "ai_agent_framework_crash_course/openai_sdk_crash_course/3_tool_using_agent/3_1_function_tools/env.example",
+      "localPath": "projects/awesome-llm-apps/ai_agent_framework_crash_course/openai_sdk_crash_course/3_tool_using_agent/3_1_function_tools/env.example",
+      "gitBlobSha": "4eb3531e3bec2093ef94e34bbfb81dc63a87d8f8",
+      "bytes": 67
+    },
+    {
+      "sourcePath": "ai_agent_framework_crash_course/openai_sdk_crash_course/3_tool_using_agent/3_1_function_tools/tools.py",
+      "localPath": "projects/awesome-llm-apps/ai_agent_framework_crash_course/openai_sdk_crash_course/3_tool_using_agent/3_1_function_tools/tools.py",
+      "gitBlobSha": "cac737cae83a94fbe0dd3c9e729d82ef4e800a78",
+      "bytes": 1008
+    },
+    {
+      "sourcePath": "ai_agent_framework_crash_course/openai_sdk_crash_course/3_tool_using_agent/3_2_builtin_tools/README.md",
+      "localPath": "projects/awesome-llm-apps/ai_agent_framework_crash_course/openai_sdk_crash_course/3_tool_using_agent/3_2_builtin_tools/README.md",
+      "gitBlobSha": "e73861f43d62d85e81c437ca7acc8de415b3f730",
+      "bytes": 1695
+    },
+    {
+      "sourcePath": "ai_agent_framework_crash_course/openai_sdk_crash_course/3_tool_using_agent/3_2_builtin_tools/__init__.py",
+      "localPath": "projects/awesome-llm-apps/ai_agent_framework_crash_course/openai_sdk_crash_course/3_tool_using_agent/3_2_builtin_tools/__init__.py",
+      "gitBlobSha": "69a20a64b7ba5fa84c79b6b455c2f170b1a66817",
+      "bytes": 31
+    },
+    {
+      "sourcePath": "ai_agent_framework_crash_course/openai_sdk_crash_course/3_tool_using_agent/3_2_builtin_tools/agent.py",
+      "localPath": "projects/awesome-llm-apps/ai_agent_framework_crash_course/openai_sdk_crash_course/3_tool_using_agent/3_2_builtin_tools/agent.py",
+      "gitBlobSha": "260abd5fb587dabcdf2293338c48051cf216e80f",
+      "bytes": 879
+    },
+    {
+      "sourcePath": "ai_agent_framework_crash_course/openai_sdk_crash_course/3_tool_using_agent/3_2_builtin_tools/env.example",
+      "localPath": "projects/awesome-llm-apps/ai_agent_framework_crash_course/openai_sdk_crash_course/3_tool_using_agent/3_2_builtin_tools/env.example",
+      "gitBlobSha": "4eb3531e3bec2093ef94e34bbfb81dc63a87d8f8",
+      "bytes": 67
+    },
+    {
+      "sourcePath": "ai_agent_framework_crash_course/openai_sdk_crash_course/3_tool_using_agent/3_3_agents_as_tools/README.md",
+      "localPath": "projects/awesome-llm-apps/ai_agent_framework_crash_course/openai_sdk_crash_course/3_tool_using_agent/3_3_agents_as_tools/README.md",
+      "gitBlobSha": "5757ecc92468a078f0151b2bd46ebd213451a78d",
+      "bytes": 2181
+    },
+    {
+      "sourcePath": "ai_agent_framework_crash_course/openai_sdk_crash_course/3_tool_using_agent/3_3_agents_as_tools/__init__.py",
+      "localPath": "projects/awesome-llm-apps/ai_agent_framework_crash_course/openai_sdk_crash_course/3_tool_using_agent/3_3_agents_as_tools/__init__.py",
+      "gitBlobSha": "7408eb0443ce236e5a018d1d971697b7fca7434f",
+      "bytes": 26
+    },
+    {
+      "sourcePath": "ai_agent_framework_crash_course/openai_sdk_crash_course/3_tool_using_agent/3_3_agents_as_tools/advanced_agent.py",
+      "localPath": "projects/awesome-llm-apps/ai_agent_framework_crash_course/openai_sdk_crash_course/3_tool_using_agent/3_3_agents_as_tools/advanced_agent.py",
+      "gitBlobSha": "cb79f71b25af49628eb2ec19667d49279288bc87",
+      "bytes": 2078
+    },
+    {
+      "sourcePath": "ai_agent_framework_crash_course/openai_sdk_crash_course/3_tool_using_agent/3_3_agents_as_tools/agent.py",
+      "localPath": "projects/awesome-llm-apps/ai_agent_framework_crash_course/openai_sdk_crash_course/3_tool_using_agent/3_3_agents_as_tools/agent.py",
+      "gitBlobSha": "c57861f436faabd531c08918b719e2da28dd5632",
+      "bytes": 1576
+    },
+    {
+      "sourcePath": "ai_agent_framework_crash_course/openai_sdk_crash_course/3_tool_using_agent/3_3_agents_as_tools/env.example",
+      "localPath": "projects/awesome-llm-apps/ai_agent_framework_crash_course/openai_sdk_crash_course/3_tool_using_agent/3_3_agents_as_tools/env.example",
+      "gitBlobSha": "b60715350c42ff3f7ed74f316874d8eb362cbc8a",
+      "bytes": 279
+    },
+    {
+      "sourcePath": "ai_agent_framework_crash_course/openai_sdk_crash_course/3_tool_using_agent/README.md",
+      "localPath": "projects/awesome-llm-apps/ai_agent_framework_crash_course/openai_sdk_crash_course/3_tool_using_agent/README.md",
+      "gitBlobSha": "ad29b1ed1ec186c1320ad9ec9801eaddf8d7a5f2",
+      "bytes": 9217
+    },
+    {
+      "sourcePath": "ai_agent_framework_crash_course/openai_sdk_crash_course/3_tool_using_agent/calculator_agent.py",
+      "localPath": "projects/awesome-llm-apps/ai_agent_framework_crash_course/openai_sdk_crash_course/3_tool_using_agent/calculator_agent.py",
+      "gitBlobSha": "002b3345b9d90251f0c1df1325e7da5eae0d4c46",
+      "bytes": 6610
+    },
+    {
+      "sourcePath": "ai_agent_framework_crash_course/openai_sdk_crash_course/3_tool_using_agent/env.example",
+      "localPath": "projects/awesome-llm-apps/ai_agent_framework_crash_course/openai_sdk_crash_course/3_tool_using_agent/env.example",
+      "gitBlobSha": "b60715350c42ff3f7ed74f316874d8eb362cbc8a",
+      "bytes": 279
+    },
+    {
+      "sourcePath": "ai_agent_framework_crash_course/openai_sdk_crash_course/3_tool_using_agent/requirements.txt",
+      "localPath": "projects/awesome-llm-apps/ai_agent_framework_crash_course/openai_sdk_crash_course/3_tool_using_agent/requirements.txt",
+      "gitBlobSha": "af644deee1702110b6e1669fb13730358afd602c",
+      "bytes": 42
+    },
+    {
+      "sourcePath": "advanced_ai_agents/multi_agent_apps/agent_teams/llm_panel_agent_team/README.md",
+      "localPath": "projects/awesome-llm-apps/advanced_ai_agents/multi_agent_apps/agent_teams/llm_panel_agent_team/README.md",
+      "gitBlobSha": "7277d345eede270bbad6abfb171fae3f74da5670",
+      "bytes": 11060
+    },
+    {
+      "sourcePath": "advanced_ai_agents/multi_agent_apps/agent_teams/llm_panel_agent_team/llm_panel_agent_team.py",
+      "localPath": "projects/awesome-llm-apps/advanced_ai_agents/multi_agent_apps/agent_teams/llm_panel_agent_team/llm_panel_agent_team.py",
+      "gitBlobSha": "5daa5671f9ceb73eac163963d46a13db17dc4df6",
+      "bytes": 13626
+    },
+    {
+      "sourcePath": "advanced_ai_agents/multi_agent_apps/agent_teams/llm_panel_agent_team/requirements.txt",
+      "localPath": "projects/awesome-llm-apps/advanced_ai_agents/multi_agent_apps/agent_teams/llm_panel_agent_team/requirements.txt",
+      "gitBlobSha": "60b41c853a728306b6b35f8a69618e046f8eaa0b",
+      "bytes": 15
+    },
+    {
+      "sourcePath": "advanced_ai_agents/multi_agent_apps/agent_teams/llm_panel_agent_team/sample_diff.patch",
+      "localPath": "projects/awesome-llm-apps/advanced_ai_agents/multi_agent_apps/agent_teams/llm_panel_agent_team/sample_diff.patch",
+      "gitBlobSha": "953cf59a0f2ab710404998c3c93cff91cdf35568",
+      "bytes": 1282
+    },
+    {
+      "sourcePath": "advanced_ai_agents/multi_agent_apps/agent_teams/llm_panel_agent_team/test_model_roster.py",
+      "localPath": "projects/awesome-llm-apps/advanced_ai_agents/multi_agent_apps/agent_teams/llm_panel_agent_team/test_model_roster.py",
+      "gitBlobSha": "43f003732b829f1f78280e06e5f5791798c72e3b",
+      "bytes": 1477
+    },
+    {
+      "sourcePath": "agent_skills/scope-creep-detector/README.md",
+      "localPath": "projects/awesome-llm-apps/agent_skills/scope-creep-detector/README.md",
+      "gitBlobSha": "d08a8f8b728ba34f51e97e42394b99ace8cc6ee9",
+      "bytes": 1231
+    },
+    {
+      "sourcePath": "agent_skills/scope-creep-detector/SKILL.md",
+      "localPath": "projects/awesome-llm-apps/agent_skills/scope-creep-detector/SKILL.md",
+      "gitBlobSha": "302718a69b41bee9abd2c1dc09585767c0de1b40",
+      "bytes": 5140
+    },
+    {
+      "sourcePath": "agent_skills/scope-creep-detector/references/scope-signals.md",
+      "localPath": "projects/awesome-llm-apps/agent_skills/scope-creep-detector/references/scope-signals.md",
+      "gitBlobSha": "92a6cfcf72b11e36bd7c1447f544b95b3b6aac88",
+      "bytes": 3268
+    },
+    {
+      "sourcePath": "agent_skills/scope-creep-detector/scripts/scope_creep.py",
+      "localPath": "projects/awesome-llm-apps/agent_skills/scope-creep-detector/scripts/scope_creep.py",
+      "gitBlobSha": "08f5ee70a3373bb914f0200064b69568255cdc31",
+      "bytes": 18793
+    }
+  ],
+  "submodules": [
+    {
+      "name": "Shubhamsaboo/awesome-llm-apps",
+      "path": "upstream/awesome-llm-apps",
+      "sha": "6930837675b2f0c6ab6a8f119e039d95025a1332",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "openai/openai-agents-python",
+      "path": "upstream/openai--openai-agents-python",
+      "sha": "510ae4b53f909252fab2146777f361dc14f831b2",
+      "license": "MIT",
+      "branch": "main",
+      "category": "AI Agent"
+    },
+    {
+      "name": "modelcontextprotocol/python-sdk",
+      "path": "upstream/modelcontextprotocol--python-sdk",
+      "sha": "61524795482ada3fbed90ddb4a778d0b6e277d24",
+      "license": "MIT",
+      "branch": "main",
+      "category": "MCP"
+    },
+    {
+      "name": "modelcontextprotocol/servers",
+      "path": "upstream/modelcontextprotocol--servers",
+      "sha": "27190e142ff46b7795382ebdb54bff916d751726",
+      "license": "Apache-2.0 / MIT / CC-BY-4.0 (transition; see LICENSE)",
+      "branch": "main",
+      "category": "MCP"
+    },
+    {
+      "name": "PrefectHQ/fastmcp",
+      "path": "upstream/PrefectHQ--fastmcp",
+      "sha": "bf2308919e54dd01584e7a011d54431bd323dea7",
+      "license": "Apache-2.0",
+      "branch": "main",
+      "category": "MCP"
+    },
+    {
+      "name": "PrefectHQ/prefect",
+      "path": "upstream/PrefectHQ--prefect",
+      "sha": "e70f2bdb0582e263b51a18cf38f2d11def74e329",
+      "license": "Apache-2.0",
+      "branch": "main",
+      "category": "自动化"
+    },
+    {
+      "name": "pallets/flask",
+      "path": "upstream/pallets--flask",
+      "sha": "49943b5a94413a530761350f04e896f76e8d620e",
+      "license": "BSD-3-Clause",
+      "branch": "main",
+      "category": "Web 开发"
+    },
+    {
+      "name": "psf/requests",
+      "path": "upstream/psf--requests",
+      "sha": "76dfda3dbbe33933fa68700320ad889a3b97aa6a",
+      "license": "Apache-2.0",
+      "branch": "main",
+      "category": "Python 自动化"
+    },
+    {
+      "name": "streamlit/streamlit",
+      "path": "upstream/streamlit--streamlit",
+      "sha": "8a24ff61e38e0a126deff52cd4bbea64a969a8a0",
+      "license": "Apache-2.0",
+      "branch": "develop",
+      "category": "数据应用"
+    },
+    {
+      "name": "langchain-ai/langchain",
+      "path": "upstream/langchain-ai--langchain",
+      "sha": "b2b14f505549c08bef5f5ea5bf08cdf15acbec5b",
+      "license": "MIT",
+      "branch": "master",
+      "category": "RAG / Agent"
+    },
+    {
+      "name": "qdrant/qdrant",
+      "path": "upstream/qdrant--qdrant",
+      "sha": "f3b7a4fba9f7876d436d11018c106e1f2f14e926",
+      "license": "Apache-2.0",
+      "branch": "master",
+      "category": "向量数据库"
+    },
+    {
+      "name": "langchain-ai/langgraph",
+      "path": "upstream/langchain-ai--langgraph",
+      "sha": "4748a0f968a89d49985f1a5fdada93897e687afe",
+      "license": "MIT",
+      "branch": "main",
+      "category": "多智能体"
+    },
+    {
+      "name": "pandas-dev/pandas",
+      "path": "upstream/pandas-dev--pandas",
+      "sha": "d3a35f9b0d127a4c0c7e8148fd0430c90f8977a8",
+      "license": "BSD-3-Clause",
+      "branch": "main",
+      "category": "数据分析"
+    },
+    {
+      "name": "astral-sh/ruff",
+      "path": "upstream/astral-sh--ruff",
+      "sha": "dde529a40d4e6929705148af1ec3aed8292eae76",
+      "license": "MIT",
+      "branch": "main",
+      "category": "编程工具"
+    },
+    {
+      "name": "pytest-dev/pytest",
+      "path": "upstream/pytest-dev--pytest",
+      "sha": "8b0f186316f578f82ccc844a5202e94817b1a5ae",
+      "license": "MIT",
+      "branch": "main",
+      "category": "编程测试"
+    },
+    {
+      "name": "huggingface/transformers",
+      "path": "upstream/huggingface--transformers",
+      "sha": "60758eb3a90f2aa18a911a4d56be0bb76e18f1d1",
+      "license": "Apache-2.0",
+      "branch": "main",
+      "category": "AI 模型"
+    },
+    {
+      "name": "fastapi/fastapi",
+      "path": "upstream/fastapi--fastapi",
+      "sha": "be154114d8e42cb8700f6da5e674581ee45acca0",
+      "license": "MIT",
+      "branch": "master",
+      "category": "Web API"
+    },
+    {
+      "name": "langflow-ai/langflow",
+      "path": "upstream/langflow-ai--langflow",
+      "sha": "28adacade959d86f06041b86154a5cdefc86b3f1",
+      "license": "MIT",
+      "branch": "main",
+      "category": "可视化工作流"
+    }
+  ],
+  "verification": {
+    "sourceBlobComparison": "matched for all imported files",
+    "dependencyExecution": "not run",
+    "securityAudit": "not performed"
+  }
+}
