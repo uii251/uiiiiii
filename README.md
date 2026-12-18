@@ -36,3 +36,22 @@ The cloud version asks for OpenAI and SerpAPI keys in the app UI. The local vers
 - Awesome LLM Apps — https://github.com/Shubhamsaboo/awesome-llm-apps — broad catalogue of agents, skills, and RAG apps (Apache-2.0).
 
 Review each project's current documentation, dependencies, API costs, and license before deployment or redistribution. Never commit API keys, passwords, or other secrets.
+
+
+## Complete upstream collection
+
+The full upstream `awesome-llm-apps` repository is attached as a Git submodule at `upstream/awesome-llm-apps`. It contains 100+ open-source AI agent, agent-skill, RAG, voice, and related projects. The submodule points to the upstream `main` revision; it is not duplicated file-by-file in this repository.
+
+To download this complete collection together with this repository:
+
+```bash
+git clone --recurse-submodules https://github.com/uii251/uiiiiii.git
+```
+
+If you already cloned this repository without submodules:
+
+```bash
+git submodule update --init --recursive
+```
+
+Upstream source: https://github.com/Shubhamsaboo/awesome-llm-apps
